@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "primal_essence_collection_bdzaa3xc.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "primal_essence_collection_bdzaa3xc.refmap.json",
+  "mixins": [],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

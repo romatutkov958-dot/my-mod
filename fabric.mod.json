@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "primal-essence-collection-bdzaa3xc",
+  "version": "3.0.0",
+  "name": "Primal Essence Collection",
+  "description": "Unlock elemental powers, switch elements, and battle in temporary gear with the Bracelet of Elements.",
+  "authors": [
+    "roma5020 using CreativeMode.net"
+  ],
+  "contact": {
+    "homepage": "https://creativemode.net",
+    "sources": "https://creativemode.net/mod/primal-essence-collection-bdzaa3xc"
+  },
+  "license": "ARR - CreativeMode.net/mod-license",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "primal_essence_collection_bdzaa3xc.PrimalEssenceCollection"
+    ],
+    "client": [
+      "primal_essence_collection_bdzaa3xc.PrimalEssenceCollectionClient"
+    ]
+  },
+  "mixins": [
+    "primal_essence_collection_bdzaa3xc.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/creativemode"
+      }
+    },
+    "creativemode:mod": {
+      "schemaVersion": 1,
+      "modId": "7b723513-2968-49c0-b8a3-0709520cf8bd",
+      "modSlug": "primal-essence-collection-bdzaa3xc",
+      "modVersion": 3
+    }
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/creativemode-telemetry.jar"
+    }
+  ]
+}
